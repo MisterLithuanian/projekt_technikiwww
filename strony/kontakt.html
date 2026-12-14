@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Dane kontaktowe i formularz kontaktowy Jana Szpaka.">
+    <meta name="theme-color" content="#f5f9fb">
+    <title>Kontakt | Jan Szpak</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Przejdź do treści</a>
+    <nav class="navbar navbar-expand-lg site-nav" aria-label="Nawigacja główna">
+      <div class="container">
+        <a class="navbar-brand brand-mark" href="../index.html#start">dr. n. med. Jan Szpak</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+          aria-controls="mainNav" aria-expanded="false" aria-label="Otwórz menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Strona główna</a></li>
+            <li class="nav-item"><a class="nav-link" href="doswiadczenie.html">Doświadczenie</a></li>
+            <li class="nav-item"><a class="nav-link" href="projekty.html">Projekty</a></li>
+            <li class="nav-item"><a class="nav-link nav-contact" href="kontakt.html" aria-current="page">Kontakt <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main id="main">
+      <header class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Skontaktuj się ze mną</p>
+          <h1>Kontakt<span class="accent">.</span></h1>
+          <p class="page-lead">Masz pytanie lub chcesz porozmawiać? Napisz do mnie, korzystając z formularza lub danych kontaktowych.</p>
+        </div>
+      </header>
+
+      <section class="content-section compact-section">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-lg-5">
+              <aside class="contact-info-card h-100" aria-labelledby="contact-info-title">
+                <p class="eyebrow">Moje dane kontaktowe</p>
+                <h2 id="contact-info-title">Jan Szpak</h2>
+                <p class="contact-specialty">Lekarz</p>
+                <dl class="contact-list">
+                  <div><dt>E-mail</dt><dd><a href="mailto:kontakt@example.com">kontakt@example.com</a></dd></div>
+                  <div><dt>Gabinet</dt><dd>Nazwa placówki i adres</dd></div>
+                  <div><dt>Godziny</dt><dd>Przykładowe godziny przyjęć</dd></div>
+                </dl>
+              </aside>
+            </div>
+            <div class="col-lg-7">
+              <div class="contact-form-card">
+                <p class="eyebrow">Napisz do mnie</p>
+                <h2>Wyślij wiadomość.</h2>
+                <form id="contactForm" class="needs-validation" novalidate>
+                  <div class="mb-3">
+                    <label class="form-label" for="name">Imię</label>
+                    <input class="form-control" id="name" name="name" autocomplete="name" required>
+                    <div class="invalid-feedback">Wpisz swoje imię.</div>
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label" for="email">Adres e-mail</label>
+                    <input class="form-control" id="email" name="email" type="email" autocomplete="email" required>
+                    <div class="invalid-feedback">Wpisz poprawny adres e-mail.</div>
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label" for="message">Wiadomość</label>
+                    <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+                    <div class="invalid-feedback">Wpisz treść wiadomości.</div>
+                  </div>
+                  <button class="btn btn-primary btn-lg" type="submit">Wyślij wiadomość <span aria-hidden="true">↗</span></button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="container d-flex flex-column flex-sm-row justify-content-between gap-2"><span>Jan Szpak · Moje portfolio lekarza</span><a href="../index.html">Strona główna</a></div></footer>
+
+    <div class="modal fade" id="confirmationModal" tabindex="-1" aria-labelledby="confirmationTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="confirmationTitle">Dziękuję za wiadomość!</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zamknij"></button>
+          </div>
+          <div class="modal-body">To tylko demonstracja.</div>
+          <div class="modal-footer"><button type="button" class="btn btn-primary" data-bs-dismiss="modal">Rozumiem</button></div>
+        </div>
+      </div>
+    </div>
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      const contactForm = document.getElementById("contactForm");
+      contactForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        contactForm.classList.add("was-validated");
+        if (contactForm.checkValidity()) {
+          bootstrap.Modal.getOrCreateInstance(document.getElementById("confirmationModal")).show();
+        }
+      });
+    </script>
+  </body>
+</html>
