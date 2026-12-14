@@ -1,3 +1,5 @@
+#Autor: Jakub Litwicki
+
 # Portfolio lekarza
 
 Responsywna strona portfolio lekarza Jana Szpaka zbudowana w HTML, CSS i Bootstrapie.
