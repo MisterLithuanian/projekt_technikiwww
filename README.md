@@ -5,7 +5,7 @@ Responsywna strona portfolio lekarza Jana Szpaka zbudowana w HTML, CSS i Bootstr
 ## Struktura
 
 ```
-index.html                     – strona główna i prezentacja profilu
+index.html                     – strona główna iprezentacja profilu
 strony/doswiadczenie.html      – doświadczenie w szpitalach i edukacja
 strony/projekty.html           – projekty edukacyjne
 strony/kontakt.html            – dane kontaktowe i demonstracyjny formularz
@@ -14,7 +14,6 @@ img/JanSzpakLekarz.jpeg        – zdjęcie profilowe
 img/Szpital_*.jpg              – zdjęcia szpitali w sekcji doświadczenia
 ```
 
-Wszystkie podstrony korzystają ze wspólnej nawigacji, palety kolorów i arkusza stylów. Formularz kontaktowy sprawdza wymagane pola i pokazuje okno Bootstrap, ale nie wysyła ani nie zapisuje danych. Uzupełnij prawdziwe okresy zatrudnienia, role i dane kontaktowe przed publikacją.
 
 ## Uruchomienie
 
